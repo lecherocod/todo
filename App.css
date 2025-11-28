@@ -1,0 +1,54 @@
+/* ------------------------------------------------------------- */
+/* 🌎 Estilos para el Cuerpo (body-like-container) */
+/* ------------------------------------------------------------- */
+.body-like-container {
+    font-family: "cursive";
+    background-color: aquamarine;
+    /* Cambiado a flex para centrar contenido vertical y horizontalmente */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Asegura que ocupe toda la altura de la ventana */
+    margin: 0; /* Elimina el margen predeterminado del body */
+}
+
+/* ------------------------------------------------------------- */
+/* 🌈 Clases Dinámicas de Color */
+/* ------------------------------------------------------------- */
+.text-green {
+    color: green;
+}
+
+.text-orange {
+    color: orange;
+}
+
+.text-red {
+    color: red;
+}
+
+/* ------------------------------------------------------------- */
+/* 📦 Contenedor Principal (Asegura que el contenedor esté centrado) */
+/* ------------------------------------------------------------- */
+.contenedor {
+    /* ... otros estilos de tu archivo palabras.css ... */
+    margin: 20px auto; /* Centra horizontalmente el contenedor */
+    /*
+     * Nota: Si .contenedor está dentro de .body-like-container,
+     * .body-like-container ya lo está centrando. 'margin: 20px auto;'
+     * es útil si .body-like-container no tiene display: flex o si
+     * quieres un margen superior/inferior específico.
+     */
+}
+
+/* ------------------------------------------------------------- */
+/* 📝 Estilo para el Textarea */
+/* ------------------------------------------------------------- */
+.textarea {
+    width: 100%;
+    height: 100px;
+    /* Importante para que el padding y el borde no aumenten el tamaño total */
+    box-sizing: border-box;
+}
+
+/* ------------------------------------------------------------- */
